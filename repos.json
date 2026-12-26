@@ -1,0 +1,22 @@
+[
+  {
+    "name": "phisher98",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "plugins": ["animeav1", "kimera"]
+  },
+  {
+    "name": "cs-drama",
+    "url": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
+    "plugins": ["doramaslatinox", "flixlatam", "gnulahd"]
+  },
+  {
+    "name": "storm",
+    "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/refs/heads/builds/repo.json",
+    "plugins": ["cinehdplus", "cuevana", "doramasyt", "entrepeliculasyseries", "pelispedia", "pelisplushd", "seriesmetro"]
+  },
+  {
+    "name": "catalogos",
+    "url": "https://raw.githubusercontent.com/kikebotello93/catalogos/master/repo.json",
+    "plugins": ["catalogoanime", "catalogodoramas", "catalogopeliculas", "catalogoseries"]
+  }
+]
